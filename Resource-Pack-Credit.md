@@ -35,6 +35,7 @@
 * Grass Flowers: https://www.planetminecraft.com/texture-pack/simple-grass-flowers/
 * Coral: https://modrinth.com/resourcepack/corality
 * Torchflower, Pitcher Plant: https://www.curseforge.com/minecraft/texture-packs/nature-revamp
+* Glow Lichen: https://modrinth.com/resourcepack/os-variated-glow-lichen
  
 ## Decoration:
 
@@ -52,6 +53,8 @@
 * Iron Door and Trapdoor: https://www.planetminecraft.com/texture-pack/pluvia-s-doors-pack/
 * Cherry Wood Doors and Trapdoors: https://www.planetminecraft.com/texture-pack/cherry-hearts/
 * Fences and Gates: https://www.curseforge.com/minecraft/texture-packs/polystash/files
+* Signs and Hanging Signs: https://modrinth.com/resourcepack/os-cleaner-signs
+* Iron Bars: https://modrinth.com/resourcepack/os-3d-iron-bars
 
 ## Blocks:
 
