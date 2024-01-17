@@ -1,0 +1,39 @@
+These are mods which are client-side only and can be safely disabled if you dislike them. They also should not go on a server.
+
+## Client Side Mods:
+- 3D Skin Layers
+- Advancements Tracker
+- AppleSkin
+- Better Advancements
+- Better F3 Plus
+- Better FPS Render Distance
+- Better Tags
+- Blur
+- BRB (Better Recipe Book)
+- Catalogue
+- CIT Resewn (Forge)
+- Controlling
+- Default Settings
+- Drippy Loading Screen
+- Dynamic Lights Reforged
+- Dynamic View
+- Embeddium
+- Embeddium++
+- Enchantment Descriptions
+- Entity Culling
+- Euphoria Patcher
+- Extreme Sound Muffler
+- FancyMenu
+- FarSight
+- GPU Memory Leak Fix
+- Lava Clear View
+- Loot Beams
+- Merchant Markers
+- Mouse Tweaks
+- My Server Is Compatible
+- Notes
+- Oculus
+- Resource Pack Overrides
+- Sound Physics
+- Tips
+- Toast Control
