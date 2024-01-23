@@ -29,12 +29,14 @@
 * Sweet Berry Bushes: https://www.planetminecraft.com/texture-pack/3d-sweet-berry-bushes/
 * Spore Blossom: https://www.curseforge.com/minecraft/texture-packs/enhanced-blossom
 * Grass, Tall Grass: https://modrinth.com/resourcepack/os-colorful-grasses
+* More Tall Grass: https://www.planetminecraft.com/texture-pack/pixperfect-s-hearty-harvest-1-19-resource-pack/
 * Dripleaf: https://www.planetminecraft.com/texture-pack/3d-cave-vines-3d-hanging-roots/
 * Wither Rose, Oxeye Daisy, Dandelion, Azure Bluet (Lupin): https://www.planetminecraft.com/texture-pack/kubban-s-flowers/
 * Grass Flowers: https://www.planetminecraft.com/texture-pack/simple-grass-flowers/
 * Coral: https://modrinth.com/resourcepack/corality
 * Torchflower, Pitcher Plant: https://www.curseforge.com/minecraft/texture-packs/nature-revamp
 * Glow Lichen: https://modrinth.com/resourcepack/os-variated-glow-lichen
+* Glow Lichen: https://www.planetminecraft.com/texture-pack/xxvi-s-glowing-cave-paintings/
  
 ## Decoration:
 
@@ -87,6 +89,8 @@
 * Horse Armor: https://www.planetminecraft.com/texture-pack/drzhark-s-horse-armor-revamped/
 * Compass: https://www.planetminecraft.com/texture-pack/nice-compass/
 * Enchanted Books: https://modrinth.com/resourcepack/even-better-enchants
+* Candles: https://www.planetminecraft.com/texture-pack/better-candles-5590286/
+* Boats: https://www.planetminecraft.com/texture-pack/azalea-boats-v2/
  
 ## Entities:
 
@@ -108,6 +112,7 @@
 * Building Gadgets: https://www.curseforge.com/minecraft/texture-packs/building-gadgets-create-like/screenshots
 * Aquaculture: https://www.planetminecraft.com/texture-pack/aquaculture-updated/
 * Farmer's Delight Mushroom Colonies: https://www.planetminecraft.com/texture-pack/mythical-forest
+* Bovines and Buttercups Pink Daisy, Limelight, Snowdrop, and Tropical Blue to pumpkins: https://www.planetminecraft.com/texture-pack/pixperfect-s-hearty-harvest-1-19-resource-pack/
 
 # CIT Packs:
 * Mushroom Soup Variants: https://www.planetminecraft.com/texture-pack/bowl-3d/
