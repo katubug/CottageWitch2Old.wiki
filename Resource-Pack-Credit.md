@@ -15,7 +15,6 @@
 * Leaves: https://www.planetminecraft.com/texture-pack/xksp-lush-foliage/ and https://www.planetminecraft.com/texture-pack/botany-s-lush-leaves/
 * Bee Nests: https://www.planetminecraft.com/texture-pack/dynamic-beehives-amp-beenests/
 * Dead Coral: https://www.planetminecraft.com/texture-pack/coral-cobblestone/
-* Dead Bushes: https://www.planetminecraft.com/texture-pack/lush-desert/
 * Diorite, Granite: https://www.planetminecraft.com/texture-pack/new-diorite-amp-granite/
 * Moss Carpet: https://www.planetminecraft.com/texture-pack/wrapped-moss-carpet/
 * Warped Roots: https://www.planetminecraft.com/texture-pack/warped-roots3d/
