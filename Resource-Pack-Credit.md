@@ -113,6 +113,7 @@
 # CIT Packs:
 * Mushroom Soup Variants: https://www.planetminecraft.com/texture-pack/bowl-3d/
 * Carved Pumpkin Scarecrow: https://www.planetminecraft.com/texture-pack/scarecrow-1-18-1-optifine/
+* Moondrop: https://moondropcit-java.carrd.co/
 
 -------------------
 
