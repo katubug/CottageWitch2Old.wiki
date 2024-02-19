@@ -16,7 +16,7 @@
 - Chests Reimagined
 - High Contrast
 - Aether: Lost Content
-- RTX More Stuffer Flowers
+- RTX More Sniffer Flowers
 - Meadow/Optifine Support
 - Programmer Art
 - Darker Ropes
