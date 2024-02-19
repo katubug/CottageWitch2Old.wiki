@@ -1,13 +1,40 @@
-# Vanilla Resource Packs:
+# What Resourcepacks should I enable?
 
-## UI and Environment:
+ We recommend you enable all resource packs except for the following:
+- Black Icons
+- Mojang Textures (mooblooms)
+- No Buds (mooblooms)
+- No Grass Block (mooblooms)
+- Aether 1.2.5 Textures
+- Aether b.1.7.3 Textures
+- Aether Colorblind Textures
+- Classic Icons
+- Create Legacy Copper
+- Gray's Mob Overhaul
+- Katu's Carpets (you can add this if you want)
+- Nature Revamp Beta
+- Chests Reimagined
+- High Contrast
+- Aether: Lost Content
+- RTX More Stuffer Flowers
+- Meadow/Optifine Support
+- Programmer Art
+- Darker Ropes
+- Bumblezone Anti-Trypophobia
+- White Icons
+
+***
+# Resource Pack Credit
+## Vanilla Resource Packs:
+
+### UI and Environment:
 * Rain and Weather: https://www.planetminecraft.com/texture-pack/angel-s-weather/
 * Sun and Moon: https://modrinth.com/resourcepack/cubic-sun-moon/version/b1.7.2
 * Enchantment Icons and Colors: https://modrinth.com/resourcepack/enchant-icons-countxd
 * Smoke: https://www.planetminecraft.com/texture-pack/warm-smoke/
 * Fire Effect: https://modrinth.com/resourcepack/low-on-fire
 
-## Nature:
+### Nature:
 
 * 3D Dripstone: https://www.curseforge.com/minecraft/texture-packs/dripstone-3d
 * 3D Snow and Amethyst: https://www.planetminecraft.com/texture-pack/xksp-naturalize/
@@ -36,9 +63,8 @@
 * Coral: https://modrinth.com/resourcepack/corality
 * Torchflower, Pitcher Plant: https://www.curseforge.com/minecraft/texture-packs/nature-revamp
 * Glow Lichen: https://modrinth.com/resourcepack/os-variated-glow-lichen
-* Glow Lichen: https://www.planetminecraft.com/texture-pack/xxvi-s-glowing-cave-paintings/
  
-## Decoration:
+### Decoration:
 
 * Paintings: https://www.planetminecraft.com/texture-pack/viaven-s-custom-paintings/ and https://www.planetminecraft.com/texture-pack/custom-paintings-by-sugrcube/
 * Carpets: https://www.planetminecraft.com/texture-pack/buul0chka-s-carpets-pack/
@@ -57,7 +83,7 @@
 * Signs and Hanging Signs: https://modrinth.com/resourcepack/os-cleaner-signs
 * Iron Bars: https://modrinth.com/resourcepack/os-3d-iron-bars
 
-## Blocks:
+### Blocks:
 
 * Ladders: https://www.planetminecraft.com/texture-pack/rope-ladders-with-vines/
 * Shulker (Default, Yellow, Light Gray, Cyan, Magenta, Light Blue, Blue, Brown): https://www.planetminecraft.com/texture-pack/unique-shulker-skins/
@@ -73,7 +99,7 @@
 * Beacons: https://www.planetminecraft.com/texture-pack/fancy-beacon-1-15/
 * Bookshelves: https://www.planetminecraft.com/texture-pack/better-bookshelf-6144175/
 
-## Items:
+### Items:
 
 * Bread: https://www.planetminecraft.com/texture-pack/breadier-bread/
 * Dyes: https://www.planetminecraft.com/texture-pack/different-dyes/
@@ -92,7 +118,7 @@
 * Candles: https://www.planetminecraft.com/texture-pack/better-candles-5590286/
 * Boats: https://www.planetminecraft.com/texture-pack/azalea-boats-v2/
  
-## Entities:
+### Entities:
 
 * Witches: https://www.planetminecraft.com/texture-pack/mushroomwitch/
 * Slimes: https://www.planetminecraft.com/texture-pack/mushroom-slimes/
@@ -105,7 +131,7 @@
 * Frogs: https://www.planetminecraft.com/texture-pack/formidable-frogs/
 * Squids: https://www.planetminecraft.com/texture-pack/octopusy-part-2-optifine/
 
-# Modded Resource Packs:
+## Modded Resource Packs:
 
 * Simple Storage Network: https://www.curseforge.com/minecraft/texture-packs/created-storage-network
 * Tom's Simple Storage: https://www.curseforge.com/minecraft/texture-packs/toms-simple-storage-revamped
@@ -114,10 +140,9 @@
 * Farmer's Delight Mushroom Colonies: https://www.planetminecraft.com/texture-pack/mythical-forest
 * Bovines and Buttercups Pink Daisy, Limelight, Snowdrop, and Tropical Blue to pumpkins: https://www.planetminecraft.com/texture-pack/pixperfect-s-hearty-harvest-1-19-resource-pack/
 
-# CIT Packs:
+## CIT Packs:
 * Mushroom Soup Variants: https://www.planetminecraft.com/texture-pack/bowl-3d/
 * Carved Pumpkin Scarecrow: https://www.planetminecraft.com/texture-pack/scarecrow-1-18-1-optifine/
-* Moondrop: https://moondropcit-java.carrd.co/
 
 -------------------
 
