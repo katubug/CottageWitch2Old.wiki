@@ -10,10 +10,10 @@
 - Aether Colorblind Textures
 - Classic Icons
 - Create Legacy Copper
-- Gray's Mob Overhaul
-- Katu's Carpets (you can add this if you want)
-- Nature Revamp Beta
-- Chests Reimagined
+- Gray's Mob Overhaul (do not enable)
+- Katu's Carpets
+- Nature Revamp Beta (do not enable)
+- Chests Reimagined (do not enable)
 - High Contrast
 - Aether: Lost Content
 - RTX More Sniffer Flowers
@@ -22,6 +22,8 @@
 - Darker Ropes
 - Bumblezone Anti-Trypophobia
 - White Icons
+
+The order in which you enable the resourcepacks should not matter, as they are edited to be compatible with one another. The resourcepacks marked "do not enable" are included in order to give credit to the pack creators. Edited versions of these packs are already present in the resourcepack list.
 
 ***
 # Resource Pack Credit
