@@ -19,6 +19,7 @@
 - RTX More Sniffer Flowers
 - Meadow/Optifine Support
 - Programmer Art
+- Quark Programmer Art
 - Darker Ropes
 - Bumblezone Anti-Trypophobia
 - White Icons
