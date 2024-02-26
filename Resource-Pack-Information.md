@@ -74,7 +74,6 @@ The order in which you enable the resourcepacks should not matter, as they are e
 * Most Potted Saplings: https://www.planetminecraft.com/texture-pack/kubban-s-saplings/
 * Potted Cherry Sapling, Potted Bamboo: https://www.planetminecraft.com/texture-pack/kubban-s-saplings/
 * Cobblestone: https://www.planetminecraft.com/texture-pack/better-cobblestone/
-* Glazed Terracotta: https://www.planetminecraft.com/texture-pack/reglazed-better-glazed-terracotta-connectivity/
 * Many Potted Plants: https://www.curseforge.com/minecraft/texture-packs/henrys-pots-and-plants
 * Potted Oxeye Daisy, Potted Dandelion, Potted Poppy, Potted Azure Bluet: https://www.planetminecraft.com/texture-pack/kubban-s-flowers/
 * Dragon Egg: https://www.planetminecraft.com/texture-pack/redesigned-dragon-egg/
