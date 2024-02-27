@@ -61,7 +61,7 @@ The order in which you enable the resourcepacks should not matter, as they are e
 * Grass, Tall Grass: https://modrinth.com/resourcepack/os-colorful-grasses
 * More Tall Grass: https://www.planetminecraft.com/texture-pack/pixperfect-s-hearty-harvest-1-19-resource-pack/
 * Dripleaf: https://www.planetminecraft.com/texture-pack/3d-cave-vines-3d-hanging-roots/
-* Wither Rose, Oxeye Daisy, Dandelion, Azure Bluet (Lupin): https://www.planetminecraft.com/texture-pack/kubban-s-flowers/
+* Wither Rose, Oxeye Daisy, Dandelion: https://www.planetminecraft.com/texture-pack/kubban-s-flowers/
 * Grass Flowers: https://www.planetminecraft.com/texture-pack/simple-grass-flowers/
 * Coral: https://modrinth.com/resourcepack/corality
 * Torchflower, Pitcher Plant: https://www.curseforge.com/minecraft/texture-packs/nature-revamp
