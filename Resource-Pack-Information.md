@@ -26,7 +26,8 @@
 
 The order in which you enable the resourcepacks should not matter, as they are edited to be compatible with one another. The resourcepacks marked "do not enable" are included in order to give credit to the pack creators. Edited versions of these packs are already present in the resourcepack list.
 ***
-# What Resourcepacks Should I disable for performance?
+# What Resourcepacks should I disable for performance?
+
 Mostly the ones which turn 2D assets into 3D. Be aware that if you're playing on a server, it will mean you may not see people's bases as they're intended.
 
 * Dynamic Beehives
