@@ -25,6 +25,30 @@
 - White Icons
 
 The order in which you enable the resourcepacks should not matter, as they are edited to be compatible with one another. The resourcepacks marked "do not enable" are included in order to give credit to the pack creators. Edited versions of these packs are already present in the resourcepack list.
+***
+# What Resourcepacks Should I disable for performance?
+Mostly the ones which turn 2D assets into 3D. Be aware that if you're playing on a server, it will mean you may not see people's bases as they're intended.
+
+* Dynamic Beehives
+* Bushy/Better Leaves
+* 3d-blast-furnace
+* 3d-woodfire-furnace
+* 3d-sweet-berry-bush
+* better spyglass
+* Botany's+3D_mushrooms
+* o's 3d Iron Bars
+* better-crops-3d
+* better-fungus-3d
+* better-stations
+* better-flowers
+* flowery ladder
+* lush-plants
+* lush-flowers
+* naturalize
+* a-yojos-lushpacc!v10
+* kubbans flowers
+* kubbans saplings
+* lopy-create-sophisticated-backpacks
 
 ***
 # Resource Pack Credit
