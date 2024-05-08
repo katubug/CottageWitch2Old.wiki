@@ -10,10 +10,6 @@
 - Aether Colorblind Textures
 - Classic Icons
 - Create Legacy Copper
-- Gray's Mob Overhaul (do not enable)
-- Katu's Carpets
-- Nature Revamp Beta (do not enable)
-- Chests Reimagined (do not enable)
 - High Contrast
 - Aether: Lost Content
 - RTX More Sniffer Flowers
@@ -24,7 +20,7 @@
 - Bumblezone Anti-Trypophobia
 - White Icons
 
-The order in which you enable the resourcepacks should not matter, as they are edited to be compatible with one another. The resourcepacks marked "do not enable" are included in order to give credit to the pack creators. Edited versions of these packs are already present in the resourcepack list.
+The order in which you enable the resourcepacks should not matter, as they are edited to be compatible with one another.
 ***
 # What Resourcepacks should I disable for performance?
 
@@ -77,7 +73,6 @@ Mostly the ones which turn 2D assets into 3D. Be aware that if you're playing on
 * Chorus: https://www.planetminecraft.com/texture-pack/better-chorus/
 * Crops: https://www.planetminecraft.com/texture-pack/better-crops-3d/
 * Nether Fungus: https://www.planetminecraft.com/texture-pack/better-fungus/
-* Glow Lichen: https://www.curseforge.com/minecraft/texture-packs/better-botanicals-3d-mushrooms/
 * Mushrooms, Cactus, Vines: https://www.planetminecraft.com/texture-pack/xksp-lush-plants/
 * Most Flowers: https://www.planetminecraft.com/texture-pack/better-flowers-3d/
 * Other Flowers (Rose bushes, Peony): https://www.planetminecraft.com/texture-pack/flamboyant-flowers-the-new-3d-flowers/
@@ -91,11 +86,11 @@ Mostly the ones which turn 2D assets into 3D. Be aware that if you're playing on
 * Coral: https://modrinth.com/resourcepack/corality
 * Torchflower, Pitcher Plant: https://www.curseforge.com/minecraft/texture-packs/nature-revamp
 * Glow Lichen: https://modrinth.com/resourcepack/os-variated-glow-lichen
+* Glow Lichen: https://www.curseforge.com/minecraft/texture-packs/better-botanicals-3d-mushrooms/
  
 ### Decoration:
 
 * Paintings: https://www.planetminecraft.com/texture-pack/viaven-s-custom-paintings/ and https://www.planetminecraft.com/texture-pack/custom-paintings-by-sugrcube/
-* Carpets: https://www.planetminecraft.com/texture-pack/buul0chka-s-carpets-pack/
 * Most Potted Saplings: https://www.planetminecraft.com/texture-pack/kubban-s-saplings/
 * Potted Cherry Sapling, Potted Bamboo: https://www.planetminecraft.com/texture-pack/kubban-s-saplings/
 * Cobblestone: https://www.planetminecraft.com/texture-pack/better-cobblestone/
@@ -131,7 +126,6 @@ Mostly the ones which turn 2D assets into 3D. Be aware that if you're playing on
 * Bread: https://www.planetminecraft.com/texture-pack/breadier-bread/
 * Dyes: https://www.planetminecraft.com/texture-pack/different-dyes/
 * Mushroom Hat: https://www.planetminecraft.com/texture-pack/mushroom-cap-hat-custom-hat-skin/
-* Elytra: https://www.planetminecraft.com/texture-pack/luna-moth-elytra-16x/
 * Totem of Undying: https://www.planetminecraft.com/texture-pack/fortune-cat-totem/
 * Turtle Helmet: https://www.planetminecraft.com/texture-pack/cute-turtle-helmet/
 * Brewing Stand GUI: https://www.curseforge.com/minecraft/texture-packs/in-game-brewing-guide
@@ -153,19 +147,15 @@ Mostly the ones which turn 2D assets into 3D. Be aware that if you're playing on
 * Allays: https://www.planetminecraft.com/texture-pack/mythical-forest
 * Cats: https://www.planetminecraft.com/texture-pack/fat-cat-4640906/
 * Silverfish: https://www.planetminecraft.com/texture-pack/silver-rats-2/
-* Ender Dragon, Wither, Villagers, Guardians: https://www.curseforge.com/minecraft/texture-packs/grays-mob-overhaul
 * Foxes: https://modrinth.com/resourcepack/formidable-foxes
 * Frogs: https://www.planetminecraft.com/texture-pack/formidable-frogs/
 * Squids: https://www.planetminecraft.com/texture-pack/octopusy-part-2-optifine/
 
 ## Modded Resource Packs:
 
-* Simple Storage Network: https://www.curseforge.com/minecraft/texture-packs/created-storage-network
-* Tom's Simple Storage: https://www.curseforge.com/minecraft/texture-packs/toms-simple-storage-revamped
 * Building Gadgets: https://www.curseforge.com/minecraft/texture-packs/building-gadgets-create-like/screenshots
 * Aquaculture: https://www.planetminecraft.com/texture-pack/aquaculture-updated/
 * Farmer's Delight Mushroom Colonies: https://www.planetminecraft.com/texture-pack/mythical-forest
-* Bovines and Buttercups Pink Daisy, Limelight, Snowdrop, and Tropical Blue to pumpkins: https://www.planetminecraft.com/texture-pack/pixperfect-s-hearty-harvest-1-19-resource-pack/
 
 ## CIT Packs:
 * Mushroom Soup Variants: https://www.planetminecraft.com/texture-pack/bowl-3d/
@@ -174,3 +164,5 @@ Mostly the ones which turn 2D assets into 3D. Be aware that if you're playing on
 -------------------
 
 If your resource pack is listed here and you would prefer it not be included in the pack, please let me know and I'll remove it!
+
+This page was last edited 5/8/2024, for version 0.32 of the modpack.
