@@ -2,22 +2,21 @@ These are mods which are client-side only and can be safely disabled if you disl
 
 ## Client Side Mods:
 - Advancements Tracker
-- Ambient Sounds
 - AppleSkin
+- Athena
 - Better Advancements
-- Better Animations Collection
 - BetterF3
 - Better F3 Plus
 - Better Tags
-- Blur
-- BRB (Better Recipe Book)
 - Catalogue
+- Celestial Configuration
 - CIT Resewn (Forge)
 - Controlling
+- Cull Less Leaves
 - Default Settings
 - Ding
 - Drippy Loading Screen
-- Effect Descriptions
+- Dynamic Lights Reforged
 - Embeddium
 - Embeddium++
 - Enchantment Descriptions
@@ -29,24 +28,29 @@ These are mods which are client-side only and can be safely disabled if you disl
 - FancyMenu
 - FarSight
 - Freecam
+- FTB Backups
 - GPU Memory Leak Fix
 - Highlighter
 - Item Borders
+- ItemZoom
 - Legendary Tooltips
 - Loot Beams
 - Mine Menu
 - Mouse Tweaks
 - My Server Is Compatible
+- Neko's Enchanted Books
 - Not Enough Animations
 - Notes
 - Oculus
+- Polytone
 - Resource Pack Overrides
+- Serious Player Animations
 - Sound Physics
 - Spit it Out
 - Stellar View
-- Textrue's Embeddium Options
 - Tiny Item Animations
 - Tips
 - Toast Control
-- Visuality
 - Weather Changer
+
+This page was last updated on 5/8/2024, for version 0.32 of the modpack.
