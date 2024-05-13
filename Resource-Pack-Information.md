@@ -155,7 +155,7 @@ Mostly the ones which turn 2D assets into 3D. Be aware that if you're playing on
 
 * Building Gadgets: https://www.curseforge.com/minecraft/texture-packs/building-gadgets-create-like/screenshots
 * Aquaculture: https://www.planetminecraft.com/texture-pack/aquaculture-updated/
-* Farmer's Delight Mushroom Colonies: https://www.planetminecraft.com/texture-pack/mythical-forest
+* Farmer's Delight: https://www.curseforge.com/minecraft/texture-packs/farmers-delight-crops-3d
 
 ## CIT Packs:
 * Mushroom Soup Variants: https://www.planetminecraft.com/texture-pack/bowl-3d/
