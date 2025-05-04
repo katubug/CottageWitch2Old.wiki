@@ -75,18 +75,20 @@ Mostly the ones which turn 2D assets into 3D. Be aware that if you're playing on
 * Nether Fungus: https://www.planetminecraft.com/texture-pack/better-fungus/
 * Mushrooms, Cactus, Vines: https://www.planetminecraft.com/texture-pack/xksp-lush-plants/
 * Most Flowers: https://www.planetminecraft.com/texture-pack/better-flowers-3d/
-* Other Flowers (Rose bushes, Peony): https://www.planetminecraft.com/texture-pack/flamboyant-flowers-the-new-3d-flowers/
+* Sunflower: https://www.planetminecraft.com/texture-pack/ikuyuk-s-botanic-collection/
+* Rose Bushes, Lilac, Peony: https://www.planetminecraft.com/texture-pack/flamboyant-flowers-the-new-3d-flowers/
 * Sweet Berry Bushes: https://www.planetminecraft.com/texture-pack/3d-sweet-berry-bushes/
 * Spore Blossom: https://www.curseforge.com/minecraft/texture-packs/enhanced-blossom
 * Grass, Tall Grass: https://modrinth.com/resourcepack/os-colorful-grasses
 * More Tall Grass: https://www.planetminecraft.com/texture-pack/pixperfect-s-hearty-harvest-1-19-resource-pack/
-* Dripleaf: https://www.planetminecraft.com/texture-pack/3d-cave-vines-3d-hanging-roots/
+* Large & Small Dripleaf: https://www.planetminecraft.com/texture-pack/3d-cave-vines-3d-hanging-roots/
 * Wither Rose, Oxeye Daisy, Dandelion: https://www.planetminecraft.com/texture-pack/kubban-s-flowers/
 * Grass Flowers: https://www.planetminecraft.com/texture-pack/simple-grass-flowers/
 * Coral: https://modrinth.com/resourcepack/corality
 * Torchflower, Pitcher Plant: https://www.curseforge.com/minecraft/texture-packs/nature-revamp
 * Glow Lichen: https://modrinth.com/resourcepack/os-variated-glow-lichen
 * Glow Lichen: https://www.curseforge.com/minecraft/texture-packs/better-botanicals-3d-mushrooms/
+* Cherry Tree Leaves: https://www.curseforge.com/minecraft/texture-packs/nature-x
  
 ### Decoration:
 
