@@ -55,7 +55,7 @@ Mostly the ones which turn 2D assets into 3D. Be aware that if you're playing on
 ## Vanilla Resource Packs:
 
 ### UI and Environment:
-* Rain and Weather: [Angel's Weather by Liminal_Angel](https://www.curseforge.com/minecraft/texture-packs/angels-weather)
+* **Rain, Weather**: Angel's Weather by Liminal_Angel {[Curseforge](https://www.curseforge.com/minecraft/texture-packs/angels-weather)} | {[Modrinth](https://modrinth.com/resourcepack/angels-weather)}
 * **Sun and Moon**: Cubic Sun & Moon by JoeFly {[Curseforge](https://www.curseforge.com/minecraft/texture-packs/cubic-sun-moon)} | {[Modrinth](https://modrinth.com/resourcepack/cubic-sun-moon)}
 * Smoke: https://www.planetminecraft.com/texture-pack/warm-smoke/
 * Fire Effect: https://modrinth.com/resourcepack/low-on-fire
