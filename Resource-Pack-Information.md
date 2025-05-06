@@ -1,24 +1,7 @@
 # What Resourcepacks should I enable?
 
  We recommend you enable all resource packs except for the following:
-- Black Icons
-- Mojang Textures (mooblooms)
-- No Buds (mooblooms)
-- No Grass Block (mooblooms)
-- Aether 1.2.5 Textures
-- Aether b.1.7.3 Textures
-- Aether Colorblind Textures
-- Classic Icons
-- Create Legacy Copper
-- High Contrast
-- Aether: Lost Content
-- RTX More Sniffer Flowers
-- Meadow/Optifine Support
-- Programmer Art
-- Quark Programmer Art
-- Darker Ropes
-- Bumblezone Anti-Trypophobia
-- White Icons
+- to be added
 
 The order in which you enable the resourcepacks should generally not matter, as they are edited to be compatible with one another, however if there is a specific order, it will be noted below.
 ***
@@ -26,26 +9,19 @@ The order in which you enable the resourcepacks should generally not matter, as 
 
 Mostly the ones which turn 2D assets into 3D. Be aware that if you're playing on a server, it will mean you may not see people's bases as they're intended.
 
-* Dynamic Beehives
-* Bushy/Better Leaves
+* xali's better leaves
 * 3d-blast-furnace
 * 3d-woodfire-furnace
 * 3d-sweet-berry-bush
-* better spyglass
-* Botany's+3D_mushrooms
 * o's 3d Iron Bars
 * better-crops-3d
-* better-fungus-3d
 * better-stations
 * better-flowers
 * flowery ladder
 * lush-plants
 * lush-flowers
-* naturalize
+* xksp naturalize
 * a-yojos-lushpacc!v10
-* kubbans flowers
-* kubbans saplings
-* lopy-create-sophisticated-backpacks
 
 ***
 # Resource Pack Credit
