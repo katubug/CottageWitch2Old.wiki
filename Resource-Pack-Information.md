@@ -2,12 +2,12 @@
 
  We recommend you enable all resource packs except for the following:
 - Black Icons
-- Angel's Weather Normal*
+- Angel's Weather Normal¹
 - Friendly Critter Art
 - Classic Icons
 - Create: Central Kitchen
 - Delightful Overhauls
-- More Azaleas*
+- More Azaleas¹
 - Quark Programmer Art
 - High Contrast
 - lowerres
@@ -20,7 +20,7 @@
 - Shader Compatible Fiery
 - White Icons
 
-* These packs have "KatuEdit" versions which should be enabled. They are included, disabled, in order to give proper credit to the authors.
+¹ These packs have "KatuEdit" versions which should be enabled. They are included, disabled, in order to give proper credit to the authors.
 
 The order in which you enable the resourcepacks should generally not matter, as they are edited to be compatible with one another, however if there is a specific order, it will be noted below.
 ***
