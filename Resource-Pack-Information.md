@@ -1,7 +1,26 @@
 # What Resourcepacks should I enable?
 
  We recommend you enable all resource packs except for the following:
-- to be added
+- Black Icons
+- Angel's Weather Normal*
+- Friendly Critter Art
+- Classic Icons
+- Create: Central Kitchen
+- Delightful Overhauls
+- More Azaleas*
+- Quark Programmer Art
+- High Contrast
+- lowerres
+- Boring More Sniffer Flowers
+- pixelaccurate
+- Programmer Art
+- Better Vanilla Gems
+- Darker Ropes
+- Bumblezone Anti-Trypophobia
+- Shader Compatible Fiery
+- White Icons
+
+* These packs have "KatuEdit" versions which should be enabled. They are included, disabled, in order to give proper credit to the authors.
 
 The order in which you enable the resourcepacks should generally not matter, as they are edited to be compatible with one another, however if there is a specific order, it will be noted below.
 ***
@@ -124,8 +143,6 @@ Mostly the ones which turn 2D assets into 3D. Be aware that if you're playing on
 * **Witches** (place above Fresh Animations): https://www.curseforge.com/minecraft/texture-packs/blues-better-witches
 * **Striders** (place above Fresh Animations): https://www.planetminecraft.com/texture-pack/the-cutest-striders/
 * **Allays** (place above Fresh Animations): https://www.planetminecraft.com/texture-pack/mythical-forest
-* **Frogs** (place above Fresh Animations): https://www.planetminecraft.com/texture-pack/formidable-frogs/
-* **Frogs** (Fresh Animations Compatibility) (place above Fresh Animations & Formidable Frogs): https://www.curseforge.com/minecraft/texture-packs/formidable-frogs-x-fresh-animations
 * **Squids** (place above Fresh Animations): https://www.planetminecraft.com/texture-pack/octopusy-part-2-optifine/
 * **Rabbits** (place above Fresh Animations): https://www.curseforge.com/minecraft/texture-packs/better-bunnies
 
